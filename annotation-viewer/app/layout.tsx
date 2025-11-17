@@ -5,8 +5,8 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Paper Annotation Stream",
-  description: "Watch Claude analyze and highlight papers in real-time",
+  title: "arXai Scholar - AI-Supported Deep Research for Literature Reviews",
+  description: "AI-Supported Deep Research for Literature Reviews",
 };
 
 export default function RootLayout({
